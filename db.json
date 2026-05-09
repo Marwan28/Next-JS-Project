@@ -1,0 +1,1021 @@
+{
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+      "productCount": 0
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=800",
+      "productCount": 0
+    },
+    {
+      "id": "home-living",
+      "name": "Home & Living",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+      "productCount": 0
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800",
+      "productCount": 0
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800",
+      "productCount": 0
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800",
+      "productCount": 0
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Noise-Cancelling Headphones",
+      "price": 299.99,
+      "originalPrice": 349.99,
+      "rating": 4.5,
+      "reviewCount": 1284,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+      ],
+      "category": "electronics",
+      "description": "Premium wireless headphones with active noise cancellation and long battery life.",
+      "stock": 45,
+      "features": [
+        "Noise cancellation",
+        "Bluetooth",
+        "30 hours battery"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Smart Watch Pro",
+      "price": 399.99,
+      "rating": 4.7,
+      "reviewCount": 892,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+      ],
+      "category": "electronics",
+      "description": "Modern smartwatch with health tracking and notifications.",
+      "stock": 32,
+      "features": [
+        "Heart rate monitor",
+        "Water resistant",
+        "GPS"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "4K Action Camera",
+      "price": 189.99,
+      "originalPrice": 229.99,
+      "rating": 4.4,
+      "reviewCount": 421,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800"
+      ],
+      "category": "electronics",
+      "description": "Compact 4K camera for travel, sports, and outdoor shooting.",
+      "stock": 24,
+      "features": [
+        "4K video",
+        "Wide angle",
+        "Stabilization"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Ultra Slim Laptop",
+      "price": 1199.99,
+      "originalPrice": 1399.99,
+      "rating": 4.8,
+      "reviewCount": 763,
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=800"
+      ],
+      "category": "electronics",
+      "description": "Powerful slim laptop for productivity, study, and daily work.",
+      "stock": 18,
+      "features": [
+        "16GB RAM",
+        "512GB SSD",
+        "Lightweight"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Portable Bluetooth Speaker",
+      "price": 89.99,
+      "rating": 4.3,
+      "reviewCount": 318,
+      "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=800"
+      ],
+      "category": "electronics",
+      "description": "Portable speaker with rich sound and waterproof design.",
+      "stock": 61,
+      "features": [
+        "Waterproof",
+        "Bluetooth",
+        "Deep bass"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Mechanical Gaming Keyboard",
+      "price": 129.99,
+      "rating": 4.6,
+      "reviewCount": 540,
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800"
+      ],
+      "category": "electronics",
+      "description": "RGB mechanical keyboard with fast switches for gaming.",
+      "stock": 37,
+      "features": [
+        "RGB lighting",
+        "Mechanical switches",
+        "USB-C"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Wireless Charging Pad",
+      "price": 39.99,
+      "rating": 4.2,
+      "reviewCount": 210,
+      "image": "https://images.unsplash.com/photo-1616410011236-7a42121dd981?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1616410011236-7a42121dd981?w=800"
+      ],
+      "category": "electronics",
+      "description": "Fast wireless charging pad for compatible smartphones.",
+      "stock": 80,
+      "features": [
+        "Fast charge",
+        "Slim design",
+        "LED indicator"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Premium Leather Jacket",
+      "price": 249.99,
+      "originalPrice": 319.99,
+      "rating": 4.8,
+      "reviewCount": 543,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800"
+      ],
+      "category": "fashion",
+      "description": "Stylish leather jacket with a modern tailored fit.",
+      "stock": 18,
+      "features": [
+        "Genuine leather",
+        "Slim fit",
+        "Durable zipper"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Classic White Sneakers",
+      "price": 119.99,
+      "rating": 4.6,
+      "reviewCount": 684,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+      ],
+      "category": "fashion",
+      "description": "Comfortable everyday sneakers with a clean minimal look.",
+      "stock": 54,
+      "features": [
+        "Comfort sole",
+        "Lightweight",
+        "Minimal design"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Cotton Oversized Hoodie",
+      "price": 69.99,
+      "rating": 4.5,
+      "reviewCount": 299,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800"
+      ],
+      "category": "fashion",
+      "description": "Soft oversized hoodie for casual streetwear outfits.",
+      "stock": 42,
+      "features": [
+        "Soft cotton",
+        "Oversized fit",
+        "Kangaroo pocket"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Denim Jacket",
+      "price": 89.99,
+      "rating": 4.4,
+      "reviewCount": 356,
+      "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=800"
+      ],
+      "category": "fashion",
+      "description": "Classic denim jacket that works with almost every outfit.",
+      "stock": 27,
+      "features": [
+        "Classic denim",
+        "Button closure",
+        "Regular fit"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Minimal Crossbody Bag",
+      "price": 74.99,
+      "rating": 4.3,
+      "reviewCount": 188,
+      "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=800"
+      ],
+      "category": "fashion",
+      "description": "Compact crossbody bag for daily essentials.",
+      "stock": 33,
+      "features": [
+        "Adjustable strap",
+        "Compact size",
+        "Premium texture"
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Summer Linen Shirt",
+      "price": 49.99,
+      "rating": 4.2,
+      "reviewCount": 145,
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800"
+      ],
+      "category": "fashion",
+      "description": "Lightweight linen shirt for warm weather.",
+      "stock": 50,
+      "features": [
+        "Breathable fabric",
+        "Relaxed fit",
+        "Button down"
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Round Sunglasses",
+      "price": 34.99,
+      "rating": 4.1,
+      "reviewCount": 96,
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800"
+      ],
+      "category": "fashion",
+      "description": "Trendy sunglasses with UV protection.",
+      "stock": 75,
+      "features": [
+        "UV protection",
+        "Lightweight frame",
+        "Modern look"
+      ]
+    },
+    {
+      "id": "15",
+      "name": "Modern Fabric Sofa",
+      "price": 799.99,
+      "originalPrice": 899.99,
+      "rating": 4.7,
+      "reviewCount": 274,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800"
+      ],
+      "category": "home-living",
+      "description": "Comfortable modern sofa for living rooms.",
+      "stock": 12,
+      "features": [
+        "Soft fabric",
+        "Solid frame",
+        "Modern design"
+      ]
+    },
+    {
+      "id": "16",
+      "name": "Wooden Coffee Table",
+      "price": 219.99,
+      "rating": 4.5,
+      "reviewCount": 178,
+      "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800"
+      ],
+      "category": "home-living",
+      "description": "Minimal wooden coffee table with clean lines.",
+      "stock": 21,
+      "features": [
+        "Natural wood",
+        "Minimal style",
+        "Easy assembly"
+      ]
+    },
+    {
+      "id": "17",
+      "name": "Ceramic Table Lamp",
+      "price": 59.99,
+      "rating": 4.4,
+      "reviewCount": 132,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800"
+      ],
+      "category": "home-living",
+      "description": "Warm table lamp for bedrooms and reading corners.",
+      "stock": 39,
+      "features": [
+        "Warm light",
+        "Ceramic base",
+        "Compact size"
+      ]
+    },
+    {
+      "id": "18",
+      "name": "Kitchen Dinnerware Set",
+      "price": 99.99,
+      "rating": 4.6,
+      "reviewCount": 221,
+      "image": "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=800"
+      ],
+      "category": "home-living",
+      "description": "Elegant dinnerware set for daily meals and guests.",
+      "stock": 28,
+      "features": [
+        "Ceramic",
+        "Dishwasher safe",
+        "12 pieces"
+      ]
+    },
+    {
+      "id": "19",
+      "name": "Luxury Bedding Set",
+      "price": 149.99,
+      "rating": 4.7,
+      "reviewCount": 307,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"
+      ],
+      "category": "home-living",
+      "description": "Soft bedding set for a hotel-like sleeping experience.",
+      "stock": 17,
+      "features": [
+        "Soft cotton",
+        "Queen size",
+        "Breathable"
+      ]
+    },
+    {
+      "id": "20",
+      "name": "Indoor Plant Pot",
+      "price": 24.99,
+      "rating": 4.3,
+      "reviewCount": 91,
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800"
+      ],
+      "category": "home-living",
+      "description": "Decorative plant pot for indoor spaces.",
+      "stock": 66,
+      "features": [
+        "Ceramic finish",
+        "Drainage hole",
+        "Modern look"
+      ]
+    },
+    {
+      "id": "21",
+      "name": "Wall Art Canvas",
+      "price": 44.99,
+      "rating": 4.2,
+      "reviewCount": 114,
+      "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800"
+      ],
+      "category": "home-living",
+      "description": "Abstract wall art canvas for modern interiors.",
+      "stock": 31,
+      "features": [
+        "Ready to hang",
+        "Canvas print",
+        "Modern style"
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Running Shoes",
+      "price": 129.99,
+      "rating": 4.6,
+      "reviewCount": 458,
+      "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800"
+      ],
+      "category": "sports",
+      "description": "Lightweight running shoes with responsive cushioning.",
+      "stock": 47,
+      "features": [
+        "Cushioned sole",
+        "Breathable mesh",
+        "Lightweight"
+      ]
+    },
+    {
+      "id": "23",
+      "name": "Yoga Mat",
+      "price": 34.99,
+      "rating": 4.5,
+      "reviewCount": 239,
+      "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=800"
+      ],
+      "category": "sports",
+      "description": "Non-slip yoga mat for workouts and stretching.",
+      "stock": 70,
+      "features": [
+        "Non-slip",
+        "Lightweight",
+        "Easy to clean"
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Adjustable Dumbbells",
+      "price": 199.99,
+      "rating": 4.7,
+      "reviewCount": 312,
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800"
+      ],
+      "category": "sports",
+      "description": "Space-saving adjustable dumbbells for home training.",
+      "stock": 14,
+      "features": [
+        "Adjustable weight",
+        "Compact",
+        "Durable grip"
+      ]
+    },
+    {
+      "id": "25",
+      "name": "Football Ball",
+      "price": 29.99,
+      "rating": 4.4,
+      "reviewCount": 186,
+      "image": "https://images.unsplash.com/photo-1614632537197-38a17061c2bd?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1614632537197-38a17061c2bd?w=800"
+      ],
+      "category": "sports",
+      "description": "Durable football for training and casual matches.",
+      "stock": 58,
+      "features": [
+        "Durable cover",
+        "Good grip",
+        "Training quality"
+      ]
+    },
+    {
+      "id": "26",
+      "name": "Tennis Racket",
+      "price": 89.99,
+      "rating": 4.3,
+      "reviewCount": 124,
+      "image": "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?w=800"
+      ],
+      "category": "sports",
+      "description": "Balanced tennis racket for beginners and casual players.",
+      "stock": 25,
+      "features": [
+        "Lightweight",
+        "Comfort grip",
+        "Balanced frame"
+      ]
+    },
+    {
+      "id": "27",
+      "name": "Sports Water Bottle",
+      "price": 19.99,
+      "rating": 4.2,
+      "reviewCount": 98,
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800"
+      ],
+      "category": "sports",
+      "description": "Reusable insulated bottle for gym and outdoor use.",
+      "stock": 90,
+      "features": [
+        "Insulated",
+        "Leak proof",
+        "Reusable"
+      ]
+    },
+    {
+      "id": "28",
+      "name": "Fitness Resistance Bands",
+      "price": 24.99,
+      "rating": 4.5,
+      "reviewCount": 201,
+      "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800"
+      ],
+      "category": "sports",
+      "description": "Resistance band set for strength and mobility workouts.",
+      "stock": 64,
+      "features": [
+        "Multiple resistance levels",
+        "Portable",
+        "Full body training"
+      ]
+    },
+    {
+      "id": "29",
+      "name": "Atomic Habits",
+      "price": 18.99,
+      "rating": 4.9,
+      "reviewCount": 1290,
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800"
+      ],
+      "category": "books",
+      "description": "A practical guide to building better habits.",
+      "stock": 100,
+      "features": [
+        "Self improvement",
+        "Paperback",
+        "Bestseller"
+      ]
+    },
+    {
+      "id": "30",
+      "name": "Clean Code",
+      "price": 39.99,
+      "rating": 4.8,
+      "reviewCount": 845,
+      "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=800"
+      ],
+      "category": "books",
+      "description": "A handbook for writing readable and maintainable code.",
+      "stock": 52,
+      "features": [
+        "Programming",
+        "Software engineering",
+        "Paperback"
+      ]
+    },
+    {
+      "id": "31",
+      "name": "The Psychology of Money",
+      "price": 21.99,
+      "rating": 4.7,
+      "reviewCount": 730,
+      "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=800"
+      ],
+      "category": "books",
+      "description": "Timeless lessons about wealth and behavior.",
+      "stock": 76,
+      "features": [
+        "Finance",
+        "Personal growth",
+        "Paperback"
+      ]
+    },
+    {
+      "id": "32",
+      "name": "Design Patterns Guide",
+      "price": 34.99,
+      "rating": 4.5,
+      "reviewCount": 268,
+      "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800"
+      ],
+      "category": "books",
+      "description": "Learn common software design patterns with examples.",
+      "stock": 40,
+      "features": [
+        "Programming",
+        "Design patterns",
+        "Examples"
+      ]
+    },
+    {
+      "id": "33",
+      "name": "Business Startup Manual",
+      "price": 26.99,
+      "rating": 4.4,
+      "reviewCount": 192,
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800"
+      ],
+      "category": "books",
+      "description": "A beginner-friendly guide to launching a small business.",
+      "stock": 48,
+      "features": [
+        "Business",
+        "Startup",
+        "Practical guide"
+      ]
+    },
+    {
+      "id": "34",
+      "name": "Modern UI Design Book",
+      "price": 29.99,
+      "rating": 4.6,
+      "reviewCount": 306,
+      "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=800"
+      ],
+      "category": "books",
+      "description": "A visual guide to designing clean modern interfaces.",
+      "stock": 36,
+      "features": [
+        "UI design",
+        "Visual examples",
+        "Beginner friendly"
+      ]
+    },
+    {
+      "id": "35",
+      "name": "Matte Lipstick Set",
+      "price": 34.99,
+      "rating": 4.6,
+      "reviewCount": 427,
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=800"
+      ],
+      "category": "beauty",
+      "description": "Long-lasting matte lipstick set with rich colors.",
+      "stock": 83,
+      "features": [
+        "Matte finish",
+        "Long lasting",
+        "Multiple shades"
+      ]
+    },
+    {
+      "id": "36",
+      "name": "Skincare Serum",
+      "price": 49.99,
+      "rating": 4.7,
+      "reviewCount": 511,
+      "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800"
+      ],
+      "category": "beauty",
+      "description": "Hydrating serum for glowing and healthy-looking skin.",
+      "stock": 58,
+      "features": [
+        "Hydrating",
+        "Lightweight",
+        "Daily use"
+      ]
+    },
+    {
+      "id": "37",
+      "name": "Makeup Brush Kit",
+      "price": 44.99,
+      "rating": 4.5,
+      "reviewCount": 276,
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=800"
+      ],
+      "category": "beauty",
+      "description": "Soft makeup brush kit for face and eye makeup.",
+      "stock": 44,
+      "features": [
+        "Soft bristles",
+        "Complete kit",
+        "Easy to clean"
+      ]
+    },
+    {
+      "id": "38",
+      "name": "Floral Perfume",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "rating": 4.8,
+      "reviewCount": 352,
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800"
+      ],
+      "category": "beauty",
+      "description": "Elegant floral perfume with a soft lasting scent.",
+      "stock": 29,
+      "features": [
+        "Floral scent",
+        "Long lasting",
+        "Elegant bottle"
+      ]
+    },
+    {
+      "id": "39",
+      "name": "Hair Care Oil",
+      "price": 24.99,
+      "rating": 4.3,
+      "reviewCount": 163,
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=800"
+      ],
+      "category": "beauty",
+      "description": "Nourishing hair oil for smoother and shinier hair.",
+      "stock": 67,
+      "features": [
+        "Nourishing",
+        "Light scent",
+        "For daily care"
+      ]
+    },
+    {
+      "id": "40",
+      "name": "Face Moisturizer Cream",
+      "price": 39.99,
+      "rating": 4.6,
+      "reviewCount": 238,
+      "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800"
+      ],
+      "category": "beauty",
+      "description": "Daily moisturizer cream for soft hydrated skin.",
+      "stock": 72,
+      "features": [
+        "Hydrating",
+        "Soft texture",
+        "Daily use"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "bDFhfpQqoLg",
+      "name": "Marwan Abdelwahab",
+      "email": "marwanabdelwahab28@gmail.com",
+      "passwordHash": "$2b$10$v8Pde2fxy7p5KoDyiR7Jg.2hP0QxTIlFMQZP4V3MG1/xeqIhJAxKS",
+      "phone": "",
+      "address": ""
+    },
+    {
+      "id": "H0fY2CZIMTk",
+      "name": "مروان عبدالوهاب عطيه محمد",
+      "email": "marwan@gmail.com",
+      "passwordHash": "$2b$10$BUfe.uXyO/EaGLhi298H.OeRw1h2mOCtlSTyfuuKUKefq0CzAmSJi",
+      "phone": "01028505615",
+      "address": "ش محمد المغربي خلف المجزر الالى"
+    }
+  ],
+  "cartItems": [
+    {
+      "id": "m-Fme9kgmYg",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "productId": "3",
+      "quantity": 3
+    },
+    {
+      "id": "ZEfyZw3w8DM",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "productId": "2",
+      "quantity": 3
+    },
+    {
+      "id": "qD8oUpNn5cQ",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "productId": "39",
+      "quantity": 4
+    }
+  ],
+  "wishlistItems": [
+    {
+      "id": "Dp2vEFSMcic",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "productId": "1"
+    },
+    {
+      "id": "BTaow0OfmIM",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "productId": "2"
+    },
+    {
+      "id": "nnu7NJE-amY",
+      "userId": "marwan@gmail.com",
+      "productId": "5"
+    },
+    {
+      "id": "FNGpSZwLBkA",
+      "userId": "marwan@gmail.com",
+      "productId": "6"
+    },
+    {
+      "id": "W5oEm8uU4eM",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "productId": "39"
+    }
+  ],
+  "orders": [
+    {
+      "id": "DvjVJJsTHug",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "date": "2026-05-09T13:26:23.868Z",
+      "status": "cancelled",
+      "total": 169.98,
+      "items": [
+        {
+          "productId": "5",
+          "productName": "Modern Table Lamp",
+          "quantity": 1,
+          "price": 79.99,
+          "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600"
+        },
+        {
+          "productId": "6",
+          "productName": "Organic Skincare Set",
+          "quantity": 1,
+          "price": 89.99,
+          "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600"
+        }
+      ]
+    },
+    {
+      "id": "0RlaJcAwXMM",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "date": "2026-05-09T13:26:26.194Z",
+      "status": "delivered",
+      "total": 89.99,
+      "items": [
+        {
+          "productId": "6",
+          "productName": "Organic Skincare Set",
+          "quantity": 1,
+          "price": 89.99,
+          "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600"
+        }
+      ]
+    },
+    {
+      "id": "UGEB3nUyaSw",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "date": "2026-05-09T13:26:35.831Z",
+      "status": "shipped",
+      "total": 949.97,
+      "items": [
+        {
+          "productId": "2",
+          "productName": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 399.99,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+        },
+        {
+          "productId": "1",
+          "productName": "Wireless Noise-Cancelling Headphones",
+          "quantity": 1,
+          "price": 299.99,
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+        },
+        {
+          "productId": "3",
+          "productName": "Premium Leather Jacket",
+          "quantity": 1,
+          "price": 249.99,
+          "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
+        }
+      ]
+    },
+    {
+      "id": "TnoAa5GleI8",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "date": "2026-05-09T13:42:07.799Z",
+      "status": "pending",
+      "total": 1499.96,
+      "items": [
+        {
+          "productId": "2",
+          "productName": "Smart Watch Pro",
+          "quantity": 3,
+          "price": 399.99,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+        },
+        {
+          "productId": "1",
+          "productName": "Wireless Noise-Cancelling Headphones",
+          "quantity": 1,
+          "price": 299.99,
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+        }
+      ]
+    },
+    {
+      "id": "M9PSibhwPcA",
+      "userId": "marwan@gmail.com",
+      "date": "2026-05-09T16:13:12.300Z",
+      "status": "processing",
+      "total": 649.98,
+      "items": [
+        {
+          "productId": "2",
+          "productName": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 399.99,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+        },
+        {
+          "productId": "3",
+          "productName": "Premium Leather Jacket",
+          "quantity": 1,
+          "price": 249.99,
+          "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
+        }
+      ]
+    },
+    {
+      "id": "6YPpYLEMrj4",
+      "userId": "marwanabdelwahab28@gmail.com",
+      "date": "2026-05-09T19:47:18.993Z",
+      "status": "processing",
+      "total": 1159.95,
+      "items": [
+        {
+          "productId": "2",
+          "productName": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 399.99,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+        },
+        {
+          "productId": "2",
+          "productName": "Smart Watch Pro",
+          "quantity": 1,
+          "price": 399.99,
+          "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+        },
+        {
+          "productId": "9",
+          "productName": "Classic White Sneakers",
+          "quantity": 3,
+          "price": 119.99,
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+        }
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
